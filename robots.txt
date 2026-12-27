@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Disallow: /log/
+fn: /DB/
+Disallow: /Security/
+Disallow: /vendor/
+Disallow: /Model/
+
+
+Sitemap: https://www.Hitbox.blog/sitemap.xml

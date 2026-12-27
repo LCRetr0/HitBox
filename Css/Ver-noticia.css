@@ -1,0 +1,208 @@
+:root {
+    --branco-principal: #f8f8f8;
+    --cinza-secundario: #999999;
+    --fundo: #1b1b1b;
+    --verde-principal: #156815;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background-color: var(--fundo);
+    color: var(--branco-principal);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    min-height: 100vh;
+    overflow-y: auto;
+     -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar, 
+body::-webkit-scrollbar,
+.Principal::-webkit-scrollbar {
+    display: none;              
+}
+.noticia-topo {
+    width: 100%;
+    height: 70vh; 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end; /* Alinha o conteúdo na parte inferior do topo */
+    padding: 60px 80px;
+    border-bottom: 3px solid var(--verde-principal);
+    position: relative;
+}
+
+.topo-conteudo {
+    max-width: 800px;
+    z-index: 2;
+}
+
+.data-publicacao {
+    display: inline-block;
+    color: var(--cinza-secundario);
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.noticia-topo h1 {
+    font-size: 3rem;
+    color: var(--branco-principal);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.subtitulo {
+    font-size: 1.3rem;
+    color: #d0d0d0;
+    line-height: 1.5;
+}
+
+/* Corpo da Notícia (Aparece ao descer a tela) */
+.noticia-corpo {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.conteudo-texto {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+    background-color: #222222;
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.rodape-artigo {
+    margin-top: 40px;
+    padding-bottom: 60px;
+}
+
+.btn-voltar {
+    display: inline-block;
+    color: var(--verde-principal);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.btn-voltar:hover {
+    color: var(--branco-principal);
+    text-decoration: underline;
+}
+
+.erro-container {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.erro-container h2 {
+    color: #ff4444;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+/* ==========================================
+   RESPONSIVIDADE (MOBILE & TABLETS)
+   ========================================== */
+
+/* Tablets e telas intermediárias (até 1024px) */
+@media (max-width: 1024px) {
+    .noticia-topo {
+        height: 55vh;
+        padding: 40px 40px;
+    }
+
+    .noticia-topo h1 {
+        font-size: 2.3rem;
+    }
+
+    .noticia-corpo {
+        max-width: 90%;
+        margin: 40px auto;
+    }
+}
+
+/* Celulares e telas menores (até 768px) */
+@media (max-width: 768px) {
+    /* Topo do artigo */
+    .noticia-topo {
+        height: auto;
+        min-height: 45vh;
+        padding: 80px 20px 30px 20px; /* Espaço no topo para evitar header fixo */
+    }
+
+    .noticia-topo h1 {
+        font-size: 1.8rem;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .subtitulo {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .data-publicacao {
+        font-size: 0.8rem;
+        margin-bottom: 10px;
+    }
+
+    /* Corpo da Notícia */
+    .noticia-corpo {
+        max-width: 100%;
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .conteudo-texto {
+        font-size: 1rem;
+        line-height: 1.6;
+        padding: 20px 15px; /* Reduz padding interno da caixa em telas pequenas */
+        border-radius: 8px;
+    }
+
+    .rodape-artigo {
+        margin-top: 25px;
+        padding-bottom: 40px;
+    }
+
+    .btn-voltar {
+        font-size: 1rem;
+    }
+
+    /* Tela de Erro */
+    .erro-container {
+        margin-top: 100px;
+        padding: 0 20px;
+    }
+
+    .erro-container h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Celulares muito pequenos (até 480px) */
+@media (max-width: 480px) {
+    .noticia-topo h1 {
+        font-size: 1.5rem;
+    }
+
+    .subtitulo {
+        font-size: 0.95rem;
+    }
+
+    .conteudo-texto {
+        padding: 15px 12px;
+    }
+}
